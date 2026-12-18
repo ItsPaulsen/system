@@ -5,7 +5,7 @@
 // confirm rather than acting on the press. One dialog serves both: the pressed
 // button carries its own title and text (data-logout-title/-text) and they are
 // copied in on open, so the wording sits in the markup beside the session it
-// describes. app.js owns the opening, closing, scroll lock and focus via
+// describes. components.js owns the opening, closing, scroll lock and focus via
 // data-dialog-open/close, and the toast via data-toast; this only fills the
 // copy in and takes the row away afterwards.
 (function () {
@@ -19,7 +19,7 @@
   const confirm = dialog.querySelector("[data-logout-confirm]");
   if (!titleSlot || !textSlot || !confirm) return;
 
-  // The row the open came from. app.js opens the dialog from its own delegated
+  // The row the open came from. components.js opens the dialog from its own delegated
   // listener, registered before this one, so by the time this runs the dialog is
   // already showing; the copy still lands in the same task, before paint.
   let pending = null;

@@ -15,7 +15,7 @@ const shared = {
 
 export default [
   {
-    ignores: ["node_modules/**"]
+    ignores: ["node_modules/**", ".artifact/**"]
   },
   js.configs.recommended,
   {

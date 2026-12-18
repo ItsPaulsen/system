@@ -709,7 +709,7 @@
 
         <!-- Left sheet holding the filter below 1024. JS moves the .blog-filter node
              into .sheet__body here, and back to the rail from 1024. The generic
-             data-dialog-open/close wiring (app.js) drives open/close/focus. -->
+             data-dialog-open/close wiring (components.js) drives open/close/focus. -->
         <dialog class="sheet sheet--left ex-filter-sheet blog__sheet" id="blog-filter-sheet">
           <div class="sheet__inner">
             <header class="sheet__header">
@@ -769,6 +769,7 @@
     <div data-chrome="grid-overlay"></div>
 
     <script src="/demo/example/chrome.js" defer></script>
+    <script src="/demo/components.js" defer></script>
     <script src="/assets/app.js" defer></script>
     <script src="/demo/example/blog/blog.js" defer></script>
   </body>

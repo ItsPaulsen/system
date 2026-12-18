@@ -283,12 +283,13 @@
         <section class="preview-block" data-lang="html">
           <h2 class="subhead">JavaScript</h2>
           <p class="section-note">
-            From <code>app.js</code>. One delegated listener opens <code>[data-dialog-open]</code>,
-            closes <code>[data-dialog-close]</code> and backdrop clicks, and locks body scroll. It
-            also names each modal from its title (<code>aria-labelledby</code>) so screen readers
-            announce more than "dialog". Shared with <a href="/demo/components/sheet/">Sheet</a>.
+            From <code>components.js</code>. One delegated listener opens
+            <code>[data-dialog-open]</code>, closes <code>[data-dialog-close]</code> and backdrop
+            clicks, and locks body scroll. It also names each modal from its title
+            (<code>aria-labelledby</code>) so screen readers announce more than "dialog". Shared
+            with <a href="/demo/components/sheet/">Sheet</a>.
           </p>
-          <div data-source="/assets/app.js" data-fn="initDialogs"></div>
+          <div data-source="/demo/components.js" data-fn="initDialogs"></div>
         </section>
 
         <section class="preview-block" data-lang="html">
@@ -300,10 +301,11 @@
             React <code>Dialog</code> has no dirty guard; compare your own values and set
             <code>disabled</code>.
           </p>
-          <div data-source="/assets/app.js" data-fn="initDirtyForms"></div>
+          <div data-source="/demo/components.js" data-fn="initDirtyForms"></div>
         </section>
       </div>
     </main>
+    <script src="/demo/components.js" defer></script>
     <script src="/assets/app.js" defer></script>
   </body>
 </html>

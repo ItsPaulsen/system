@@ -1,3 +1,6 @@
 node_modules
 CNAME
 .claude/settings.local.json
+.artifact
+scripts/artifact/content/**/*.html
+scripts/artifact/content/**/README.md

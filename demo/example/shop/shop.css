@@ -1518,7 +1518,7 @@
   /* ── Suggestions ──────────────────────────────────────────────────────────
      The Select popup's surface, since this is the same kind of thing: a list
      that hangs under a control and takes a press. Positioned by CSS rather than
-     by app.js's floating helper, because it is not portalled anywhere.
+     by components.js's floating helper, because it is not portalled anywhere.
 
      Its own surface under the card's, as wide as the card and starting directly
      under the field: it is pulled up over the card's bottom inset, so the rows

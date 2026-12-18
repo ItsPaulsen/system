@@ -371,24 +371,26 @@
         <section class="preview-block" data-lang="html">
           <h2 class="subhead">JavaScript</h2>
           <p class="section-note">
-            From <code>app.js</code>. Makes <code>.table-wrap</code> a focusable scroll region
-            (<code>role="region"</code> + <code>tabindex</code> + label) only while it overflows, so
-            tables that fit get no stray tab stop. React uses a <code>ResizeObserver</code>.
+            From <code>components.js</code>. Makes <code>.table-wrap</code> a focusable scroll
+            region (<code>role="region"</code> + <code>tabindex</code> + label) only while it
+            overflows, so tables that fit get no stray tab stop. React uses a
+            <code>ResizeObserver</code>.
           </p>
-          <div data-source="/assets/app.js" data-fn="initTables"></div>
+          <div data-source="/demo/components.js" data-fn="initTables"></div>
         </section>
 
         <section class="preview-block" data-lang="html">
           <h2 class="subhead">JavaScript (data table)</h2>
           <p class="section-note">
-            From <code>app.js</code>. Wires <code>data-table</code>: sortable headers reorder the
-            <code>tbody</code> and toggle <code>aria-sort</code>; the header checkbox drives row
+            From <code>components.js</code>. Wires <code>data-table</code>: sortable headers reorder
+            the <code>tbody</code> and toggle <code>aria-sort</code>; the header checkbox drives row
             selection and reflects all/some/none as checked/indeterminate.
           </p>
-          <div data-source="/assets/app.js" data-fn="initDataTables"></div>
+          <div data-source="/demo/components.js" data-fn="initDataTables"></div>
         </section>
       </div>
     </main>
+    <script src="/demo/components.js" defer></script>
     <script src="/assets/app.js" defer></script>
   </body>
 </html>

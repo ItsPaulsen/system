@@ -231,10 +231,10 @@
         <section class="preview-block" data-lang="html">
           <h2 class="subhead">JavaScript</h2>
           <p class="section-note">
-            From <code>app.js</code>. Sets the fill width from the value and updates the
+            From <code>components.js</code>. Sets the fill width from the value and updates the
             <code>&lt;output&gt;</code>. Call once on load; re-run after adding sliders dynamically.
           </p>
-          <div data-source="/assets/app.js" data-fn="initSliders"></div>
+          <div data-source="/demo/components.js" data-fn="initSliders"></div>
         </section>
 
         <section class="preview-block" data-lang="html">
@@ -244,10 +244,11 @@
             <code>slider-range:change</code> with <code>{ min, max }</code> for anything that needs
             a formatted readout.
           </p>
-          <div data-source="/assets/app.js" data-fn="initSliderRanges"></div>
+          <div data-source="/demo/components.js" data-fn="initSliderRanges"></div>
         </section>
       </div>
     </main>
+    <script src="/demo/components.js" defer></script>
     <script src="/assets/app.js" defer></script>
   </body>
 </html>

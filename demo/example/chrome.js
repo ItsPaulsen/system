@@ -430,7 +430,7 @@
 // same node is relocated into the left sheet, so its state (open groups, checked
 // boxes, price range) survives the move. Mirrors the 1024px breakpoint in
 // shop.css and blog.css. The sheet open/close/focus is handled by the generic
-// dialog wiring in app.js.
+// dialog wiring in components.js.
 //
 // Lives here rather than in shop.js and blog.js because the two were identical
 // but for their selectors: the pages mark their own rail, main column and sheet

@@ -597,7 +597,7 @@
      instead of overflowing it. The right-edge clamp in positionFloating measures
      the list, so a widened list still can't run off-screen.
 
-     The hook has to sit on the <ul> itself: app.js portals an open list to
+     The hook has to sit on the <ul> itself: components.js portals an open list to
      <body>, so a `.ex-sort .select__list` descendant selector stops matching
      the moment it opens. */
   .ex-sort-list {
@@ -1505,7 +1505,7 @@ The shelf holds the row's two measurements, because the arrows sit outside
 
   /* ── Menu ───────────────────────────────────────────────────────────────────
      The real Sheet component (.sheet) provides the panel, slide-in animation,
-     ::backdrop, Esc + focus trap, and open/close wiring (app.js, via
+     ::backdrop, Esc + focus trap, and open/close wiring (components.js, via
      data-dialog-open/close). Only the menu-specific layout lives here. */
 
   .ex-menu {
@@ -1527,7 +1527,7 @@ The shelf holds the row's two measurements, because the arrows sit outside
 
   /* Fixed column: head and foot are non-scrolling flex items (genuinely pinned);
      only the middle scrolls. The page is scroll-locked while the menu is open
-     (app.js), so no chaining to worry about, the inner just clips. */
+     (components.js), so no chaining to worry about, the inner just clips. */
   .ex-menu .sheet__inner {
     /* No padding here, head, scroll and foot each own their gutter, so the scroll
      can pad its own edges (giving the focus ring room without being clipped). */

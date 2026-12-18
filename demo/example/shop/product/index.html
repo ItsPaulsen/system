@@ -244,7 +244,7 @@
                 </button>
                 <!-- The photograph is a trigger for the larger view as well as the
                      button below; product.js stops the click that ends a drag from
-                     reaching it. Opening runs through app.js either way, which is
+                     reaching it. Opening runs through components.js either way, which is
                      what locks the body scroll and parks focus so nothing opens
                      with a stray ring on the close button. -->
                 <div class="carousel__viewport pdp-gallery__viewport" data-dialog-open="pdp-zoom">
@@ -387,7 +387,7 @@
                        accessible name, and aria-pressed carries the state rather
                        than the label swapping under it.
 
-                       data-toast is the shell's own hook (assets/app.js); product.js
+                       data-toast is the components' own hook (demo/components.js); product.js
                        rewrites the line and its type before the click reaches it,
                        so the toast says which way the toggle went. -->
                   <button
@@ -2431,6 +2431,7 @@
       defer
     ></script>
     <script src="/demo/example/chrome.js" defer></script>
+    <script src="/demo/components.js" defer></script>
     <script src="/assets/app.js" defer></script>
     <script src="/demo/example/map.js" defer></script>
     <script src="/demo/example/store.js" defer></script>

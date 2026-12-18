@@ -907,7 +907,7 @@
 
   /* Custom listbox: a styled trigger + a floating option list, for when the
    native picker's look isn't enough (custom option rendering, a checkmark on
-   the selected row). Prefer Native Select when you don't need that. app.js
+   the selected row). Prefer Native Select when you don't need that. components.js
    (initSelects) wires open/close, selection, and keyboard nav.
 
    Structure:
@@ -980,7 +980,7 @@
   }
 
   .select__list {
-    /* Positioned by app.js (positionFloating), which sets left/top/width/max-height.
+    /* Positioned by components.js (positionFloating), which sets left/top/width/max-height.
      Select portals this to <body> and uses position:absolute page coords (below);
      Combobox keeps it in the DOM and overrides to position:fixed so a screen reader
      can follow aria-activedescendant into it (a body portal breaks that). */
@@ -1077,7 +1077,7 @@
 
   /* Reusable floating surface built on the native Popover API. Because it lives
    in the top layer it escapes any overflow/stacking context, and popover="auto"
-   gives light-dismiss (outside click), Esc, and focus-return for free. app.js
+   gives light-dismiss (outside click), Esc, and focus-return for free. components.js
    (positionPopover) places it and keeps it clamped in view on scroll; the
    dropdown menu is the one exception, positioned via CSS anchor positioning
    (below). Open-only fade + rise, matching Dialog; close is instant. */
@@ -1100,7 +1100,7 @@
 
   /* The dropdown menu places itself declaratively with CSS anchor positioning:
    below the invoker, start-aligned, flipping when there's no room. Other popovers
-   are positioned by app.js (positionPopover), so this block is menu-only. */
+   are positioned by components.js (positionPopover), so this block is menu-only. */
   @supports (position-area: bottom) {
     .menu__list {
       margin-block-start: 4px;
@@ -1139,7 +1139,7 @@
 
   /* Menu-button pattern: a trigger opens a floating list of actions (role="menu"
    / menuitem) built on the Popover primitive above, as opposed to Select's
-   single-value listbox. The native popover owns show/hide/dismiss; app.js
+   single-value listbox. The native popover owns show/hide/dismiss; components.js
    (initMenus) adds the menu keyboard model (roving arrow focus + type-ahead).
 
    Structure:
@@ -2162,7 +2162,7 @@
   /* ── Dialog ────────────────────────────────────────────────────────────── */
 
   /* Native <dialog>, focus trap, Esc-to-close, and an inert background come for
-   free. Open with dialog.showModal(); app.js wires [data-dialog-open="id"] and
+   free. Open with dialog.showModal(); components.js wires [data-dialog-open="id"] and
    [data-dialog-close], and a click on the backdrop closes it.
 
    The content column is a scroll area (see Scroll area, whose block this needs
@@ -2332,7 +2332,7 @@
 
   /* Edge-anchored panel on native <dialog>: same focus-trap, Esc, and inert
    backdrop as Dialog, and the same data-dialog-open / data-dialog-close wiring
-   (app.js). Anchored to the inline-end edge; --left flips it to inline-start.
+   (components.js). Anchored to the inline-end edge; --left flips it to inline-start.
    Same open-only fade + nudge as Dialog (here on the X axis, toward its edge);
    close is instant.
 
@@ -2466,7 +2466,7 @@
   }
 
   /* The body is a scroll area (see Scroll area, whose block this needs alongside
-   this one): the platform bar is hidden and app.js draws the thumb, so a long
+   this one): the platform bar is hidden and components.js draws the thumb, so a long
    sheet reads the same everywhere instead of an overlay bar that hides itself
    on macOS and a permanent gutter on Windows.
 
@@ -3561,7 +3561,7 @@
 
   /* ── Pagination ────────────────────────────────────────────────────────── */
 
-  /* Numbered page navigation. app.js (initPagination) renders a bounded window
+  /* Numbered page navigation. components.js (initPagination) renders a bounded window
    (first + last always shown, the current page ±1, ellipses bridging the gaps)
    from a data-total / data-page seed, and keeps it interactive. The current
    page carries aria-current="page"; the icon-only prev/next carry an aria-label.
@@ -3655,7 +3655,7 @@
    (::-webkit-slider-* and ::-moz-range-*).
 
    The track fills up to the thumb: Firefox has ::-moz-range-progress natively;
-   WebKit/Chrome have no equivalent, so app.js (initSliders) tracks the value in
+   WebKit/Chrome have no equivalent, so components.js (initSliders) tracks the value in
    --slider-fill and a hard-stop gradient paints the filled portion.
 
    Structure:
@@ -3739,7 +3739,7 @@
   }
 
   /* Optional wrapper: a label on the inline-start and a live value on the
-   inline-end, above the track. app.js (initSliders) keeps the <output> in sync.
+   inline-end, above the track. components.js (initSliders) keeps the <output> in sync.
 
    Structure:
    <div class="slider-field">
@@ -3784,7 +3784,7 @@
 
   /* Two-handle range: two native <input type="range"> stacked on one track, so
    each thumb keeps native keyboard, touch and screen-reader behaviour and only
-   the "handles can't cross" rule is ours (app.js, initSliderRanges).
+   the "handles can't cross" rule is ours (components.js, initSliderRanges).
 
    Why stacked natives rather than a custom control: a div-based range means
    re-implementing role="slider" twice, aria-valuemin/max/now, and arrow/Home/End
@@ -4880,7 +4880,7 @@
    but scrollbars are composited separately and Chrome won't reliably repaint the
    thumb when the container's :hover flips, so reveal-on-hover fails
    intermittently and lingers after the pointer leaves. A DOM thumb is
-   deterministic. The trade is that this needs JS (initScrollAreas in app.js) to
+   deterministic. The trade is that this needs JS (initScrollAreas in components.js) to
    size and place the thumb.
 
    The viewport stays a real scroll container, so keyboard scrolling, wheel and
@@ -4989,7 +4989,7 @@
 
   /* ── Carousel ──────────────────────────────────────────────────────────── */
 
-  /* A horizontal, snapping slider of items with prev/next controls. app.js
+  /* A horizontal, snapping slider of items with prev/next controls. components.js
    (initCarousel) owns the position: it translates the track, drags it with the
    pointer (mouse and touch) with a rubber-band past the ends, settles on release
    (a drag past 30% of the viewport commits, so does a quick one of any length,
@@ -4999,7 +4999,7 @@
    --carousel-cols sets how many items show at once (default 1); --carousel-gap
    the space between them. The item flex-basis subtracts the gaps so N items fit
    exactly. Override the vars on the root (or per breakpoint) for a multi-up view.
-   --carousel-slide times the settle, and app.js reads it from the root.
+   --carousel-slide times the settle, and components.js reads it from the root.
 
    Under a finger (hover:none and pointer:coarse) the viewport is a native scroll
    container with snap points instead, so the swipe is the platform's own momentum
@@ -5047,7 +5047,7 @@
     --carousel-cols: 1;
 
     /* The settle: how the track travels after a release, a button, or a jump.
-     app.js reads it off the root, so a page can retime one carousel without
+     components.js reads it off the root, so a page can retime one carousel without
      touching the engine. Long and eased at both ends, which is what stops a snap
      from reading as a click into place; the same timing for a flick as for a
      button, so the slide arrives the same way however it was asked for. */
@@ -5080,7 +5080,7 @@
   /* Under a finger it is a scroll container instead, and the swipe is the
    platform's: its momentum, its rubber band at the ends, its snap curve. A
    transform engine has to reimplement all three from a pointer's position and a
-   clock, and the approximation is what a thumb notices. app.js reads the same
+   clock, and the approximation is what a thumb notices. components.js reads the same
    media query and hands the movement over (it scrolls rather than transforms, and
    its drag doesn't arm), so the arrows, the thumbnails and the status keep
    working the same way.

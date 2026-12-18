@@ -73,9 +73,9 @@
           <p class="section-note">
             The foundation under <a href="/demo/components/dropdown/">Dropdown Menu</a>: the native
             Popover API for top-layer rendering, light-dismiss, and Esc. The
-            <code>popovertarget</code> button opens and closes it natively; app.js only positions it
-            and keeps it in view on scroll. Use <code>--panel</code> for content padding and
-            <code>--center</code> to center it on the trigger.
+            <code>popovertarget</code> button opens and closes it natively; components.js only
+            positions it and keeps it in view on scroll. Use <code>--panel</code> for content
+            padding and <code>--center</code> to center it on the trigger.
           </p>
           <div class="example" data-example>
             <div class="component-preview">
@@ -146,14 +146,15 @@
         <section class="preview-block" data-lang="html">
           <h2 class="subhead">JavaScript</h2>
           <p class="section-note">
-            From <code>app.js</code>. <code>initPopovers</code> positions each popover, clamps it to
-            the viewport, and keeps it placed on scroll, plus a close-on-Tab-away tidy-up. (The
-            dropdown menu is the exception, placed with CSS anchor positioning.)
+            From <code>components.js</code>. <code>initPopovers</code> positions each popover,
+            clamps it to the viewport, and keeps it placed on scroll, plus a close-on-Tab-away
+            tidy-up. (The dropdown menu is the exception, placed with CSS anchor positioning.)
           </p>
-          <div data-source="/assets/app.js" data-fn="initPopovers"></div>
+          <div data-source="/demo/components.js" data-fn="initPopovers"></div>
         </section>
       </div>
     </main>
+    <script src="/demo/components.js" defer></script>
     <script src="/assets/app.js" defer></script>
   </body>
 </html>

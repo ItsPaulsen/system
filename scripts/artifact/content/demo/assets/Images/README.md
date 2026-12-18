@@ -1,0 +1,1 @@
+Abstract color-field images for cards, media slots and carousels (800px versions; the source also ships 400, 640 and 1044 widths for `srcset`). Decorative: give them empty `alt` unless they carry content.

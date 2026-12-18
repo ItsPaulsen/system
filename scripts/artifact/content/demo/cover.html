@@ -1,0 +1,103 @@
+<!-- @dsCard height=288 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" />
+<style>
+  html, body { margin: 0; }
+  .cv-cover {
+    --ex-dot: rgb(from var(--ink-primary) r g b / 0.1);
+    --ex-shadow: var(--surface-rim), 0 4px 16px 0 rgb(40 40 40 / 0.06);
+    position: relative; width: 960px; height: 288px; overflow: hidden;
+    background: var(--background-secondary) radial-gradient(var(--ex-dot) 1.5px, transparent 1.5px) 0 0 / 22px 22px;
+    font-family: var(--font-sans); color: var(--ink-primary);
+  }
+  [data-theme="dark"] .cv-cover { --ex-shadow: var(--surface-rim), 0 4px 16px 0 rgb(0 0 0 / 0.2); }
+  .cv-text { position: absolute; left: 40px; bottom: 36px; max-width: 440px; }
+  .cv-name { margin: 0; font-size: 120px; line-height: 0.95; font-weight: 500; letter-spacing: -0.02em; }
+  .cv-tag { margin: 12px 0 0; font-size: 14px; line-height: 1.5; }
+
+  /* Cards from the example hero, laid out at full size and scaled to 60%. */
+  .cv-stage { position: absolute; left: 488px; top: 0; width: 800px; height: 480px; scale: 0.6; transform-origin: 0 0; }
+  .cv-item { position: absolute; left: var(--x); top: var(--y); }
+  .ex-card { box-sizing: border-box; background: var(--background-secondary); border-radius: var(--radius-md); box-shadow: var(--ex-shadow); padding: 20px; }
+  .ex-chips { width: 390px; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .ex-theme-wrap { display: inline-flex; padding: 8px; border-radius: var(--radius-full); }
+  .ex-theme-wrap .toggle-group { width: 368px; }
+  .ex-profile { width: 280px; padding: 16px; display: flex; align-items: center; gap: 12px; }
+  .ex-profile__text { flex: 1; display: grid; }
+  .ex-profile__name { font-size: var(--font-body-small-emphasized-size); font-weight: var(--font-body-small-emphasized-weight); line-height: 1.35; }
+  .ex-profile__role { font-size: var(--font-body-small-size); line-height: 1.35; color: var(--ink-secondary); }
+  .ex-profile__chevron, .ex-privacy__chevron { flex: none; width: 18px; height: 18px; color: var(--ink-tertiary); }
+  .ex-privacy { width: 387px; display: grid; gap: 10px; }
+  .ex-privacy__head { display: flex; align-items: center; gap: 10px; }
+  .ex-privacy__icon { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: var(--radius-full); background: var(--primary-soft); color: var(--primary-foreground); }
+  .ex-privacy__icon svg { width: 24px; height: 24px; }
+  .ex-privacy__title { flex: 1; font-size: var(--font-body-medium-emphasized-size); font-weight: var(--font-body-medium-emphasized-weight); }
+  .ex-privacy__note { margin: 0; font-size: var(--font-body-small-size); line-height: var(--font-body-small-lh); color: var(--ink-secondary); }
+  .ex-settings { width: 460px; }
+  .ex-settings__row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 16px; }
+  .ex-settings__row:first-child { padding-top: 0; }
+  .ex-settings__row:last-child { padding-bottom: 0; }
+  .ex-settings__row + .ex-settings__row { border-top: var(--border-width) solid var(--fill-tertiary); }
+  .ex-settings__text { display: grid; gap: 2px; }
+  .ex-settings__title { font-size: var(--font-body-small-emphasized-size); font-weight: var(--font-body-small-emphasized-weight); line-height: var(--font-body-small-emphasized-lh); }
+  .ex-settings__note { font-size: var(--font-caption-medium-size); line-height: var(--font-caption-medium-lh); color: var(--ink-secondary); }
+  .ex-fab { width: 56px; height: 56px; padding: 0; }
+</style>
+<div class="cv-cover">
+  <div class="cv-stage" inert>
+    <div class="cv-item" style="--x: 24px; --y: 24px">
+      <div class="ex-card ex-chips">
+        <label class="chip chip--as-checkbox"><input type="checkbox" class="chip__input" checked />Design</label>
+        <label class="chip chip--as-checkbox"><input type="checkbox" class="chip__input" />Engineering</label>
+        <label class="chip chip--as-checkbox"><input type="checkbox" class="chip__input" />Product</label>
+        <label class="chip chip--as-checkbox"><input type="checkbox" class="chip__input" />Legal</label>
+        <label class="chip chip--as-checkbox"><input type="checkbox" class="chip__input" checked />Marketing</label>
+      </div>
+    </div>
+    <div class="cv-item" style="--x: 448px; --y: 40px">
+      <div class="ex-card ex-privacy">
+        <div class="ex-privacy__head">
+          <span class="ex-privacy__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" /><path d="M9.5 12l1.5 1.5l3 -3.5" /></svg></span>
+          <span class="ex-privacy__title">Privacy and security</span>
+          <svg class="ex-privacy__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6l-6 6" /></svg>
+        </div>
+        <p class="ex-privacy__note">Show and edit your privacy and security settings</p>
+      </div>
+    </div>
+    <div class="cv-item" style="--x: 40px; --y: 196px">
+      <div class="ex-card ex-theme-wrap">
+        <div class="toggle-group toggle-group--pill" role="radiogroup" aria-label="Theme">
+          <input type="radio" name="cover-theme" id="cover-light" class="toggle-group__radio" checked />
+          <label class="toggle-group__tab" for="cover-light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /><path d="M3 12h1M12 3v1M20 12h1M12 20v1M5.6 5.6l.7 .7M18.4 5.6l-.7 .7M17.7 17.7l.7 .7M6.3 17.7l-.7 .7" /></svg><span class="toggle-group__label">Light</span></label>
+          <input type="radio" name="cover-theme" id="cover-dark" class="toggle-group__radio" />
+          <label class="toggle-group__tab" for="cover-dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" /></svg><span class="toggle-group__label">Dark</span></label>
+        </div>
+      </div>
+    </div>
+    <div class="cv-item" style="--x: 480px; --y: 232px">
+      <div class="ex-card ex-profile">
+        <span class="avatar"><img class="avatar__img" src="{{avatar-1}}" alt="" /><span class="avatar__status" aria-hidden="true"></span></span>
+        <div class="ex-profile__text"><span class="ex-profile__name">Courtney Doe</span><span class="ex-profile__role">Chief of Systems</span></div>
+        <svg class="ex-profile__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6l6 -6" /></svg>
+      </div>
+    </div>
+    <div class="cv-item" style="--x: 24px; --y: 312px">
+      <div class="ex-card ex-settings">
+        <div class="ex-settings__row">
+          <div class="ex-settings__text"><span class="ex-settings__title">Pause all</span></div>
+          <label class="switch"><span class="switch__input-wrapper"><input type="checkbox" role="switch" class="switch__input" /><span class="switch__knob"></span></span></label>
+        </div>
+        <div class="ex-settings__row">
+          <div class="ex-settings__text"><span class="ex-settings__title">Reminder emails</span><span class="ex-settings__note">See notifications you may have missed</span></div>
+          <label class="switch"><span class="switch__input-wrapper"><input type="checkbox" role="switch" class="switch__input" checked /><span class="switch__knob"></span></span></label>
+        </div>
+      </div>
+    </div>
+    <div class="cv-item" style="--x: 528px; --y: 352px">
+      <button type="button" class="button button--primary button--icon ex-fab" aria-label="Go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 7l-10 10M8 7l9 0l0 9" /></svg></button>
+    </div>
+  </div>
+  <div class="cv-text">
+    <h1 class="cv-name">System</h1>
+    <p class="cv-tag">Neutral first, one violet accent, plain CSS.</p>
+  </div>
+</div>

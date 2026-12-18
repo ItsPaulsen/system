@@ -330,7 +330,7 @@
 
   // Favorite is a toggle, so the toast has to be able to say both things. The
   // shell reads the line and its type off the button when the click reaches
-  // document (assets/app.js), and a listener on the button itself runs first, so
+  // document (demo/components.js), and a listener on the button itself runs first, so
   // this sets them for the press already in flight rather than the next one.
   //
   // Success on the way in and the shell's `removed` on the way out: a green check
@@ -407,7 +407,7 @@
   // carousel, so which slide is showing, which colour it belongs to and the
   // track's own transform all come along, and there is no second set of slides to
   // keep in step. The dialog's own opening is the generic [data-dialog-open]
-  // wiring in app.js; this only owns the move.
+  // wiring in components.js; this only owns the move.
   const zoom = document.getElementById("pdp-zoom");
   const slot = zoom && zoom.querySelector("[data-pdp-zoom-slot]");
   if (gallery && zoom && slot) {
@@ -417,7 +417,7 @@
     // changed width; without it the slide would sit at the old offset.
     const remeasure = () => window.dispatchEvent(new Event("resize"));
 
-    // The photograph carries data-dialog-open itself, so app.js opens it the same
+    // The photograph carries data-dialog-open itself, so components.js opens it the same
     // way the button does: that's what locks the body scroll and parks focus, so
     // nothing opens with a stray ring on the close button. All this has to do is
     // stop the click that ends a drag from getting there, and that means
@@ -437,7 +437,7 @@
       });
     }
 
-    // The button opens through app.js's delegated handler. This listener is
+    // The button opens through components.js's delegated handler. This listener is
     // registered while the document is still parsing, so it runs first and the
     // gallery is already in the slot by the time the dialog opens. `close` covers
     // every way out (button, backdrop, Escape).
@@ -447,7 +447,7 @@
     // away. Without it the photograph leaves the page in the same frame the panel
     // starts fading in, so the fade plays over a hole where the image was, which
     // is what read as a flicker. The clone needs no wiring: it carries the track's
-    // inline transform, so it draws the slide the gallery was showing, and app.js
+    // inline transform, so it draws the slide the gallery was showing, and components.js
     // has long since run, so its data-carousel is never initialised. inert and
     // aria-hidden keep it out of the tab order, the accessibility tree, and the
     // delegated open handler its viewport would otherwise still match.

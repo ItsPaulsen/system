@@ -466,7 +466,7 @@
 
   /* ── Image rail ───────────────────────────────────────────────────────────
      Thumbnails of the selected colour, wired to the carousel by its own
-     [data-carousel-goto] hook: app.js jumps the track and puts aria-current on
+     [data-carousel-goto] hook: components.js jumps the track and puts aria-current on
      the current thumb, so the styling above hangs off state, not a class. The
      colour itself is chosen in the buy column.
 

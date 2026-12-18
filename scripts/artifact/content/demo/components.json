@@ -1,0 +1,138 @@
+{
+  "accordion": {
+    "group": "Content"
+  },
+  "alert": {
+    "group": "Feedback"
+  },
+  "avatar": {
+    "group": "Content"
+  },
+  "badge": {
+    "group": "Feedback"
+  },
+  "breadcrumb": {
+    "group": "Navigation"
+  },
+  "button": {
+    "group": "Actions",
+    "height": 1600
+  },
+  "calendar": {
+    "group": "Dates"
+  },
+  "card": {
+    "group": "Content"
+  },
+  "carousel": {
+    "group": "Content",
+    "drop": ["Jump to a slide"],
+    "css": ".component-preview .carousel { max-width: 360px; }"
+  },
+  "checkbox": {
+    "group": "Forms"
+  },
+  "chip": {
+    "group": "Content"
+  },
+  "combobox": {
+    "group": "Forms"
+  },
+  "date-picker": {
+    "group": "Dates"
+  },
+  "date-range": {
+    "group": "Dates"
+  },
+  "dialog": {
+    "group": "Overlays"
+  },
+  "dropdown": {
+    "group": "Actions"
+  },
+  "empty": {
+    "group": "Feedback"
+  },
+  "error-summary": {
+    "group": "Forms"
+  },
+  "file-upload": {
+    "group": "Forms"
+  },
+  "input": {
+    "group": "Forms"
+  },
+  "input-group": {
+    "group": "Forms"
+  },
+  "item": {
+    "group": "Content"
+  },
+  "link": {
+    "group": "Actions"
+  },
+  "native-select": {
+    "group": "Forms"
+  },
+  "navigation-menu": {
+    "group": "Navigation"
+  },
+  "number-field": {
+    "group": "Forms"
+  },
+  "pagination": {
+    "group": "Navigation"
+  },
+  "popover": {
+    "group": "Overlays"
+  },
+  "progress": {
+    "group": "Feedback"
+  },
+  "radio": {
+    "group": "Forms"
+  },
+  "scroll-area": {
+    "group": "Content"
+  },
+  "select": {
+    "group": "Forms"
+  },
+  "separator": {
+    "group": "Content"
+  },
+  "sheet": {
+    "group": "Overlays"
+  },
+  "skeleton": {
+    "group": "Feedback",
+    "drop": ["Table"]
+  },
+  "slider": {
+    "group": "Forms"
+  },
+  "spinner": {
+    "group": "Feedback"
+  },
+  "switch": {
+    "group": "Forms"
+  },
+  "table": {
+    "group": "Content"
+  },
+  "tabs": {
+    "group": "Navigation"
+  },
+  "textarea": {
+    "group": "Forms"
+  },
+  "toast": {
+    "group": "Feedback"
+  },
+  "toggle-group": {
+    "group": "Actions"
+  },
+  "tooltip": {
+    "group": "Overlays"
+  }
+}
